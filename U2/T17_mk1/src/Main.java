@@ -30,8 +30,13 @@ public class Main {
 		exercitoPoñente.engadirGuerreiro(s5);
 		exercitoPoñente.engadirGuerreiro(s6);
 		exercitoPoñente.engadirGuerreiro(f2);
+
+		System.out.println(exercitoNorte);
+		System.out.println(exercitoPoñente);
 		
 		exercitoNorte.lanzarAtaque(exercitoPoñente);
+
+		System.out.println(exercitoPoñente);
 	}
 
 }
